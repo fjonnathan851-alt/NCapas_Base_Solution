@@ -1,0 +1,74 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageReference Include="MediatR" Version="14.1.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.6" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.6" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Domain_Layer\Domain_Layer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Cooperativa\DTOs\Agencia\" />
+    <Folder Include="Cooperativa\DTOs\Ciudad\" />
+    <Folder Include="Cooperativa\DTOs\Cliente\" />
+    <Folder Include="Cooperativa\DTOs\Credito\" />
+    <Folder Include="Cooperativa\DTOs\CreditoDetalleCuota\" />
+    <Folder Include="Cooperativa\DTOs\Cuenta\" />
+    <Folder Include="Cooperativa\DTOs\Empleado\" />
+    <Folder Include="Cooperativa\DTOs\Transaccion\" />
+    <Folder Include="Cooperativa\DTOs\TipoTransaccion\" />
+    <Folder Include="Cooperativa\DTOs\TipoCuenta\" />
+    <Folder Include="Cooperativa\DTOs\TipoCredito\" />
+    <Folder Include="Cooperativa\Feactures\Agencia\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Agencia\Queries\GetAgenciaByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\Agencia\Queries\GetAgenciaById\" />
+    <Folder Include="Cooperativa\Feactures\Ciudad\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Ciudad\Queries\GetCiudadByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\Ciudad\Queries\GetCiudadById\" />
+    <Folder Include="Cooperativa\Feactures\Cliente\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Cliente\Queries\GetClienteByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\Cliente\Queries\GetClienteById\" />
+    <Folder Include="Cooperativa\Feactures\CreditoDetalleCuota\Commands\" />
+    <Folder Include="Cooperativa\Feactures\CreditoDetalleCuota\Queries\GetCreditoDetalleCuotaByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\CreditoDetalleCuota\Queries\GetCreditoDetalleCuotaById\" />
+    <Folder Include="Cooperativa\Feactures\Credito\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Credito\Queries\GetCreditoByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\Credito\Queries\GetCreditoById\" />
+    <Folder Include="Cooperativa\Feactures\Cuenta\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Cuenta\Queries\GetCuentaByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\Cuenta\Queries\GetCuentaById\" />
+    <Folder Include="Cooperativa\Feactures\Empleado\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Empleado\Queries\GetEmpleadoByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\Empleado\Queries\GetEmpleadoById\" />
+    <Folder Include="Cooperativa\Feactures\Persona\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Persona\Queries\GetPersonaByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\TipoCredito\Commands\" />
+    <Folder Include="Cooperativa\Feactures\TipoCredito\Queries\GetTipoCreditoByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\TipoCredito\Queries\GetTipoCreditoById\" />
+    <Folder Include="Cooperativa\Feactures\TipoCuenta\Commands\" />
+    <Folder Include="Cooperativa\Feactures\TipoCuenta\Queries\GetTipoCuentaByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\TipoCuenta\Queries\GetTipoCuentaById\" />
+    <Folder Include="Cooperativa\Feactures\TipoTransaccion\Commands\" />
+    <Folder Include="Cooperativa\Feactures\TipoTransaccion\Queries\GetTipoTransaccionByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\TipoTransaccion\Queries\GetTipoTransaccionById\" />
+    <Folder Include="Cooperativa\Feactures\Transaccion\Commands\" />
+    <Folder Include="Cooperativa\Feactures\Transaccion\Queries\GetTransaccionByFiltro\" />
+    <Folder Include="Cooperativa\Feactures\Transaccion\Queries\GetTransaccionById\" />
+    <Folder Include="Cooperativa\Features\Persona\Commands\CrearPersona\" />
+    <Folder Include="Mapping\Empleado\" />
+  </ItemGroup>
+
+</Project>

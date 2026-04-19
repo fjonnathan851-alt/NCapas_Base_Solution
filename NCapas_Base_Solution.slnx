@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Application_Layer/Application_Layer.csproj" />
+  <Project Path="Data_Access/Data_Access.csproj" />
+  <Project Path="Domain_Layer/Domain_Layer.csproj" />
+  <Project Path="Presentacion.WindowsForms/Presentacion.WindowsForms.csproj" Id="89900b10-1c04-40f3-818f-f69a0f88848c" />
+</Solution>
